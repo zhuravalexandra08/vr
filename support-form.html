@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container support">
+    <h1 class="support__title">Связь с поддержкой</h1>
+    <hr class="support__hr">
+    <form class="row g-3">
+        <label for="inputEmail4" class="support-label">Имя</label>
+        <input type="email" class="support-control" id="inputEmail4" placeholder="sample@mail.com">
+        <label for="inputAddress" class="support-label">Почта</label>
+        <input type="text" class="support-control" id="inputAddress" placeholder="Санкт-Петербург, ул Московская 23">
+      <label for="support-lab" class="support-label">Выберите тему</label>
+      <select class="form-select form-select-sm" aria-label="Small select example" id="support-lab">
+  <option selected>Проблема со шлемом</option>
+  <option value="1">Проблема с доставкой</option>
+  <option value="2">Проблема при использовании шлема</option>
+  <option value="3">Рекомендации по обслуживанию</option>
+  <option value="4">Общие вопросы</option>
+  <option value="5">Жалобы и предложения</option>
+    </select>
+    <div class="mb-3">
+
+  <label for="exampleFormControlTextarea1" class="form-label">Доп комментарий</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+  <a class="btn btn-primary">Оформить</a>
+    </form>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

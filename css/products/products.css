@@ -1,0 +1,75 @@
+.products {
+    height: 100vh;
+}
+
+.products__grid {
+    display: grid;
+    grid-template-rows: repeat(2, 320px);
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas: "vrlight accessories market"
+    "vrlight vrpro vrpro";
+    gap: 20px;
+}
+
+.products__item {
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product__item-title {
+    font-size: 4rem;
+    line-height: 70%;
+    font-weight: 900;
+}
+
+.products__item:not(.products__vrlight) {
+    color: var(--text2);
+}
+
+.products__accessories .product__item-title, 
+.products__market .product__item-title {
+    font-size: 3rem;
+}
+
+.products__vrlight .product__item-title {
+    margin-bottom: 43px;
+}
+
+.product__button {
+    align-self: flex-end;
+    margin-top: auto;
+}
+
+.products__vrpro .product__item-text {
+    width: 70%;
+}
+
+.products__vrpro {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.products__vrpro .product__button {
+    margin-left: auto;
+}
+
+.products__vrlight {
+    grid-area: vrlight;
+    background:  radial-gradient(89.01% 93.94% at 12% 31%,rgba(179.8599853515625, 97.75, 244.375, 1),rgba(255, 255, 255, 0) 100%), url(../../img/product-1.png) top/contain no-repeat;
+}
+
+.products__vrpro {
+    grid-area: vrpro;
+    background:  linear-gradient(135deg, rgba(22.3124942779541, 255, 255, 0.8) 10%, rgba(22.3124942779541, 255, 255, 0.5) 50%,rgba(0, 0, 0, 0) 70%), url(../../img/product-2.png) center/cover no-repeat;
+}
+
+.products__accessories {
+    grid-area: accessories;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(../../img/product-3.png) center/cover no-repeat;
+}
+
+.products__market {
+    grid-area: market;
+    background: radial-gradient(99.81% 81.47% at 2% 6%,rgba(255, 69.2750015258789, 10.625004768371582, 1),rgba(255, 10.625004768371582, 10.625004768371582, 0) 100%),radial-gradient(174.18% 138.59% at 100% 98%,rgba(255, 69.2750015258789, 10.625004768371582, 1),rgba(0, 0, 0, 0)), url(../../img/product-4.png) center/cover no-repeat;
+}

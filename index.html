@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="img/favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- <button type="button" class="btn btn-primary">Primary</button> -->
+    <input type="checkbox" id="menu-toggle">
+    <nav class="menu">
+        <div class="menu__main">
+            <a class="menu__logo" href="#">
+                <img src="img/site-logo.svg" alt="логотип сайта">
+            </a>
+            <div class="menu__buttons">
+                <label for="menu-toggle" class="menu__toggle">Продукция</label>
+                <a class="menu__buy btn btn-primary" href="form.html">Купить</a>
+            </div>
+        </div>
+        <div class="menu__rolled">
+            <a class="menu__roll-item">
+                <img src="img/menu-item1.svg">
+                <p class="menu__text">VR glasses light</p>
+            </a>
+            <a class="menu__roll-item">
+                <img src="img/menu-item2.svg">
+                <p class="menu__text">VR glasses Pro</p>
+            </a>
+            <a class="menu__roll-item">
+                <img src="img/menu-item3.svg">
+                <p class="menu__text">Аксессуары</p>
+            </a>
+        </div>
+    </nav>
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">VR Гарнитуры для дома и разработки</h1>
+            <p class="header__description">Соревнуйся с друзями, работай и разрабатывай в VR. Приобретай одну из двух
+                гарнитур и уже завтра тебе ее доставят</p>
+            <div class="header__graphics">
+                <img src="img/header-img.png">
+                <div class="header__angular1"></div>
+                <div class="header__angular2"></div>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <section class="products">
+            <div class="container">
+                <h2 class="products__title">Продукция</h2>
+                <hr class="products__hr">
+                <div class="products__grid">
+                    <div class="products__item products__vrlight">
+                        <h3 class="product__item-title">VR Glasses light</h3>
+                        <p class="product__item-text">Самые популярные очки. Сочетание легкости, комфорта и отличных
+                            характеристик. По доступной цене</p>
+                        <a class="product__button btn btn-primary" href="vrlight.html">Подробнее</a>
+                    </div>
+                    <div class="products__item products__vrpro">
+                        <h3 class="product__item-title">VR Glasses PRO</h3>
+                        <p class="product__item-text">Бескомпромиссная мощность и красота. Самые современные технологии
+                            для реализации ваших идей</p>
+                        <a class="product__button btn btn-primary" href="vrpro.html">Подробнее</a>
+                    </div>
+                    <div class="products__item products__accessories">
+                        <h3 class="product__item-title">Аксессуары</h3>
+                        <a class="product__button btn btn-primary" href="accessoriesr.html">Подробнее</a>
+                    </div>
+                    <div class="products__item products__market">
+                        <h3 class="product__item-title">VRSOFT
+                            Маркет</h3>
+                        <p class="product__item-text">Игры и приложения для ваших очков</p>
+                        <button class="product__button btn btn-primary">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="video">
+            <div class="video__container container">
+                <video src="video/video.mp4" autoplay loop muted></video>
+            </div>
+        </section>
+        <section class="opportunities">
+            <div class="container opportunities__container">
+                <h2 class="opportunities__title">Возмо <br> жности</h2>
+                <hr>
+                <div class="opportunities__body">
+                    <input type="radio" name="opportunities" id="opp-fitness">
+                    <input type="radio" name="opportunities" id="opp-work">
+                    <input type="radio" name="opportunities" id="opp-ent">
+                    <input type="radio" name="opportunities" id="opp-edu">
+                    <div class="opportunities__buttons">
+                        <label for="opp-fitness">Фитнес</label>
+                        <label for="opp-work">Работа</label>
+                        <label for="opp-ent">Развлечение</label>
+                        <label for="opp-edu">Образование</label>
+                    </div>
+                    <div class="opportunities__images">
+                        <div class="opportunities__slide opportunities__slide1">
+                            <p class="opportunities__slide-text">Используйте шлем для своих тренировок. Миллионы разных
+                                сценариев, для комплексоной поддержки и развития тела</p>
+                        </div>
+                        <div class="opportunities__slide opportunities__slide2">
+                            <p class="opportunities__slide-text">Сотни игр и развлечений для любых возрастов. Встроенный магазин с доступом напрямую из шлема</p>
+                        </div>
+                        <div class="opportunities__slide opportunities__slide3">
+                            <p class="opportunities__slide-text">Создай рабочее пространство мечты. Работай на орбите марса или на вершине Альп. Виртуальные офисы, боты и  множество других программ для организации работы в VR</p>
+                        </div>
+                        <div class="opportunities__slide opportunities__slide4">
+                            <p class="opportunities__slide-text">Обучайся и изучай с VR. Возможность строить изучать механизмы и проводить опыты без вреда для жизни и с виртуальными помощниками</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="other">
+            <div class="other__container container">
+                <div class="other__cards">
+                    <div class="other__card">
+
+                        <h3 class="other__title">Блог о VR</h3>
+                        <p class="other__text">Узнай о новость в Vr первым, читая наш блог</p>
+                    </div>
+                    <div class="other__card">
+                        <h3 class="other__title">Наша компания</h3>
+                        <p class="other__text">Хочешь узнать о нас больше? Культура, работа и отдых в компании</p>
+                    </div>
+                    <div class="other__card">
+                        <h3 class="other__title">VR Workspace</h3>
+                        <p class="other__text">Истории о том, как люди покидают офисы и работают в VR пространстве</p>
+                    </div>
+                    <div class="other__card">
+                        <h3 class="other__title">И многое другое</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__item footer__quest">
+                <h3 class="footer__title">VR QUEST</h3>
+                <p class="footer__text">Связаться с нами</p>
+                <p class="footer__text">Вакансии</p>
+                <p class="footer__text">Часто задаваемые вопросы</p>
+            </div>
+            <div class="footer__item footer__dev">
+                <h3 class="footer__title">VR GAMES</h3>
+                <p class="footer__text">Разработка</p>
+                <p class="footer__text">Наборы для разработчиков</p>
+            </div>
+            <div class="footer__item footer__shop">
+                <h3 class="footer__title">VR SHOP</h3>
+                <p class="footer__text">VR glasses light</p>
+                <p class="footer__text">VR glasses pro</p>
+                <p class="footer__text">Аксессуары</p>
+            </div>
+            <div class="footer__item footer__social">
+                <h3 class="footer__title">Социальные сети</h3>
+                <div class="footer__imgs">
+                    <img src="img/inst.png">
+                    <img src="img/facebook.png">
+                    <img class="footer__vk" src="img/vk.png">
+                </div>
+                <hr>
+            </div>
+
+            <div class="footer__item footer__help">
+                <h3 class="footer__title">Сайт разработан учеником ивановым в целях обучения</h3>
+                <p class="footer__text">Нужна поддержка? Свяжитесь с нашим отделом помощи клиентам</p>
+                <a class="footer__button" href="support-form.html">Связаться</a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+.other {
+    height: 100vh;
+}
+
+.other__container {
+    display: flex;
+    background: url(../../img/other-bg.png) left/contain no-repeat;
+    height: 100%;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.other__cards {
+    display: grid;
+    grid-template-columns: repeat(2, 320px);
+    grid-template-rows: repeat(2, 230px);
+    gap: 20px;
+}
+
+.other__card {
+    background-color: var(--card-color);
+    color: var(--text2);
+    padding: 15px;
+    position: relative;
+}
+
+.other__text {
+    font-size: 1rem;
+    font-weight: lighter;
+}
+
+.other__card:hover::after {
+    content: "Временно недоступен";
+    width: 325px;
+    height: 85px;
+    color: var(--text1);
+    font-weight: 300;
+    font-size: 1rem;
+    padding: 30px 78px 30px 22px;
+    background: url(../../img/other-unavalible-icon.svg) right 19px center/36px no-repeat;
+    background-color: var(--text2);
+    /* background-position: right 19px; */
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transform: translate(10%, 20%);
+    z-index: 3;
+}

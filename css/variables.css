@@ -1,0 +1,9 @@
+:root {
+    --text1: black;
+    --text2: white;
+    --active: #0D6EFD;
+    --card-color: #222222;
+    --gradient1: radial-gradient(191.13% 141.42% at 0% 0%, #3479ff 0%, #b462f4 100%);
+    --gradient2: radial-gradient(191.13% 141.42% at 0% 0%, #ff450b 0%, #b462f4 100%);
+    --gradient3: radial-gradient(191.13% 141.42% at 0% 0%, #ff8c21 0%, #ffdb5c 100%);
+}

@@ -1,0 +1,109 @@
+.vrpro_body {
+    background-color: #2B2A32;
+}
+.vrpro-body__grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(5, 419px);
+    grid-template-areas: "title title"
+    "hardware hardware"
+    "input input"
+    "technical ."
+    "technical buy";
+    gap: 20px;
+    background-color: #2B2A32;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.vrpro-body__title, .vrpro-body__hardware, .vrpro-body__input {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.vrpro-body__title hr {
+    border: 1.5px white solid;
+    opacity: 1;
+}
+
+.vrpro-body__title {
+    grid-area: title;
+}
+
+.vrpro-body__title h1 {
+    text-align: right;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.vrpro-body__hardware {
+    grid-area: hardware;
+    text-align: right;
+}
+
+.vrpro-body__hardware h2, .vrpro-body__input h2 {
+    font-weight: 900;
+    font-size: 3rem;
+    margin-bottom: 21px;
+}
+
+.vrpro-body__input {
+    grid-area: input;
+    text-align: right;
+}
+
+.vrpro-body__technical {
+    grid-area: technical;
+    background-color: var(--text2);
+    color: var(--text1);
+    padding: 27px 34px 27px 21px;
+}
+
+.vrpro-body__technical h2 {
+    font-weight: 900;
+    font-size: 3rem;
+    margin-bottom: 33px;
+}
+
+.vrpro-body__technical p {
+    font-size: 2rem;
+    font-weight: 300;
+}
+
+.vrpro-body__buy {
+    grid-area: buy;
+    background: var(--gradient2);
+    text-align: right;
+    color: var(--text2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 55px 41px;
+}
+
+.vrpro-body__buy button {
+    padding: 16px 50px;
+}
+
+.vrpro-body__img {
+    height: 100%;
+}
+
+.vrpro-body__buy h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    width: 50%;
+}
+
+.vrpro-body__buy p {
+    font-size: 2rem;
+}
+
+.vrpro-body__buy a {
+    padding: 16px 50px;
+    font-size: 2rem;
+}

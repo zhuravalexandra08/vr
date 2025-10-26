@@ -1,0 +1,107 @@
+.opportunities__title {
+    font-weight: 900;
+}
+
+.opportunities__body input {
+    display: none;
+}
+
+.opportunities__body {
+    display: flex;
+    height: 465px;
+}
+
+.opportunities__buttons {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.opportunities__buttons label {
+    padding: 35px 26px;
+    height: 25%;
+    font-size: 2rem;
+}
+
+.opportunities__slide {
+    text-align: right;
+    height: 0;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.opportunities__images {
+    height: 465px;
+    overflow: hidden;
+    flex-grow: 1;
+}
+
+.opportunities__slide-text {
+    color: white;
+    width: 40%;
+    text-align: right;
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    font-size: 2rem;
+    line-height: 2.1rem;
+    font-weight: 700;
+
+}
+
+.opportunities__slide1 {
+    background: url(../../img/opp-img1.png) center/cover;
+}
+
+.opportunities__slide2 {
+    background: url(../../img/opp-img2.png) center/cover;
+}
+
+.opportunities__slide3 {
+    background: url(../../img/opp-img3.png) center/cover;
+}
+
+.opportunities__slide4 {
+    background: url(../../img/opp-img4.png) center/cover;
+}
+
+#opp-fitness:checked ~ .opportunities__buttons label:nth-of-type(1) {
+    background-color: var(--card-color);
+    color: var(--text2);
+}
+
+#opp-work:checked ~ .opportunities__buttons label:nth-of-type(2) {
+    background-color: var(--card-color);
+    color: var(--text2);
+}
+
+#opp-ent:checked ~ .opportunities__buttons label:nth-of-type(3) {
+    background-color: var(--card-color);
+    color: var(--text2);
+}
+
+#opp-edu:checked ~ .opportunities__buttons label:nth-of-type(4) {
+    background-color: var(--card-color);
+    color: var(--text2);
+}
+
+#opp-fitness:checked ~ .opportunities__images .opportunities__slide1 {
+    height: 100%;
+}
+
+#opp-work:checked ~ .opportunities__images .opportunities__slide2 {
+    height: 100%;
+}
+
+#opp-ent:checked ~ .opportunities__images .opportunities__slide3 {
+    height: 100%;
+}
+
+#opp-edu:checked ~ .opportunities__images .opportunities__slide4 {
+    height: 100%;
+}
+
+.opportunities__body {
+    margin-bottom: 100px;
+}

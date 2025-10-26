@@ -1,0 +1,104 @@
+.vrlight-body__grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(5, 419px);
+    grid-template-areas: "title title"
+    "hardware hardware"
+    "input input"
+    "technical ."
+    "technical buy";
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.vrlight-body__title, .vrlight-body__hardware, .vrlight-body__input {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.vrlight-body__title hr {
+    border: 1.5px black solid;
+    opacity: 1;
+}
+
+.vrlight-body__title {
+    grid-area: title;
+}
+
+.vrlight-body__title h1 {
+    text-align: right;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.vrlight-body__hardware {
+    grid-area: hardware;
+    text-align: right;
+}
+
+.vrlight-body__hardware h2, .vrlight-body__input h2 {
+    font-weight: 900;
+    font-size: 3rem;
+    margin-bottom: 21px;
+}
+
+.vrlight-body__input {
+    grid-area: input;
+    text-align: right;
+}
+
+.vrlight-body__technical {
+    grid-area: technical;
+    background-color: var(--text1);
+    color: var(--text2);
+    padding: 27px 34px 27px 21px;
+}
+
+.vrlight-body__technical h2 {
+    font-weight: 900;
+    font-size: 3rem;
+    margin-bottom: 33px;
+}
+
+.vrlight-body__technical p {
+    font-size: 2rem;
+    font-weight: 300;
+}
+
+.vrlight-body__buy {
+    grid-area: buy;
+    background: var(--gradient1);
+    text-align: right;
+    color: var(--text2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 55px 41px;
+}
+
+.vrlight-body__buy button {
+    padding: 16px 50px;
+}
+
+.vrlight-body__img {
+    height: 100%;
+}
+
+.vrlight-body__buy h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    width: 50%;
+}
+
+.vrlight-body__buy p {
+    font-size: 2rem;
+}
+
+.vrlight-body__buy a {
+    padding: 16px 50px;
+    font-size: 2rem;
+}

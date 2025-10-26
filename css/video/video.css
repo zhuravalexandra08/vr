@@ -1,0 +1,9 @@
+.video {
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+
+.video__container video {
+    transform: translateX(-2.5%);
+}

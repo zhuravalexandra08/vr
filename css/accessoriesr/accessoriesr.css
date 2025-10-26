@@ -1,0 +1,88 @@
+
+.accessoriesr__grid {
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-rows: repeat(7, 285px);
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas: "card2 card2 card1 card1"
+    "card2 card2 card3 card3"
+    "card4 card4 card5 card6"
+    "card7 card7 card8 card8"
+    "card9 card9 card9 card9"
+    "card10 card11 card11 card11"
+    "card12 card12 card13 card13";
+}
+
+.accessoriesr__card {
+    background-color: #EFF0F1;
+}
+
+.accessoriesr__card img {
+    height: 100%;
+    
+}
+
+.accessoriesr__card1 {
+    grid-area: card1;
+    background-color: white;
+}
+
+.accessoriesr__card2 {
+    grid-area: card2;
+}
+
+.accessoriesr__card3 {
+    grid-area: card3;
+
+}
+
+.accessoriesr__card4 {
+    grid-area: card4;
+
+}
+
+.accessoriesr__card5 {
+    grid-area: card5;
+
+}
+
+.accessoriesr__card6 {
+    grid-area: card6;
+
+}
+
+.accessoriesr__card7 {
+    grid-area: card7;
+
+}
+
+.accessoriesr__card8 {
+    grid-area: card8;
+
+}
+
+.accessoriesr__card9 {
+    grid-area: card9;
+
+}
+
+.accessoriesr__card10 {
+    grid-area: card10;
+
+}
+
+.accessoriesr__card11 {
+    grid-area: card11;
+
+}
+
+.accessoriesr__card12 {
+    grid-area: card12;
+
+}
+
+.accessoriesr__card13 {
+    grid-area: card13;
+}

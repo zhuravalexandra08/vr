@@ -1,0 +1,28 @@
+.form__title {
+    width: 445px;
+    font-size: 4rem;
+    font-weight: 900;
+    text-align: right;
+    margin-left: auto;
+    margin-top: 46px;
+}
+
+.form__hr {
+    border: 1.5px var(--text1) solid;
+    opacity: 1;
+    width: 330px;
+    margin-left: auto;
+}
+
+.form-label{
+    font-size: 2rem;
+    font-weight: 900;
+}
+.form-control::placeholder {
+    color: #DFDFDF;
+}
+
+.form__button {
+    margin: auto;
+    display: block;
+}

@@ -1,0 +1,96 @@
+
+.footer {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+.footer__container {
+    display: grid;
+    grid-template-columns: repeat(5, 244px);
+    grid-template-rows: repeat(2, 275px);
+    grid-template-areas: "quest dev shop help help"
+    "social social social help help";
+    gap: 30px;
+    margin-top: 100px;
+}
+
+.footer__quest {
+    grid-area: quest;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.footer__dev {
+    grid-area: dev;
+}
+
+.footer__shop {
+    grid-area: shop;
+}
+
+.footer__social {
+    grid-area: social;
+    padding-top: 150px;
+}
+
+.footer__social .footer__title {
+    transform: translateY(125%);
+}
+
+.footer__social hr {
+    border: 1px solid white;
+}
+
+.footer__imgs {
+    transform: translateX(75%);
+}
+
+.footer__social img {
+    height: 60px;
+    width: 60px;
+    margin-right: 50px;
+}
+
+.footer__social .footer__vk {
+    height: 35px;
+}
+
+.footer__help {
+    grid-area: help;
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+    text-align: right;
+}
+
+.footer__help .footer__text, .footer__help .footer__title {
+    font-weight: 400;
+    padding-bottom: 150px;
+    width: 458px;
+}
+
+.footer__button {
+    width: 394px;
+    height: 79px;
+    color: black;
+    background-color: white;
+    border: none;
+    padding: 28px 146px;
+    text-decoration: none;
+}
+
+.footer__title {
+    font-size: 2rem;
+    font-weight: 900;
+    padding-bottom: 20px;
+}
+
+.footer__text {
+    font-size: 1rem;
+    font-weight: 900;
+    padding-bottom: 4px;
+}

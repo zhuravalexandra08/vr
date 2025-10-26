@@ -1,0 +1,28 @@
+.support__title {
+    width: 445px;
+    font-size: 4rem;
+    font-weight: 900;
+    text-align: right;
+    margin-left: auto;
+    margin-top: 46px;
+}
+
+.support__hr {
+    border: 1.5px var(--text1) solid;
+    opacity: 1;
+    width: 330px;
+    margin-left: auto;
+}
+
+.support-label{
+    font-size: 2rem;
+    font-weight: 900;
+}
+.support-control::placeholder {
+    color: #DFDFDF;
+}
+
+.support .btn {
+    width: fit-content;
+    margin: auto;
+}
